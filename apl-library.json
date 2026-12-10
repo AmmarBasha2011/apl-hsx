@@ -1,20 +1,20 @@
 {
-  "name": "hsx",
-  "package": "hsx",
-  "version": "1.0.0",
-  "title": "مكتبة hsx للغة APL",
-  "description": "مكتبة hsx للغة APL. كلمات عربية للغة APL تلف حزمة hsx.",
-  "entry": "hsx_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "hsx"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "hsx"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-hsx"
+ "name": "hsx",
+ "package": "hsx",
+ "version": "1.0.0",
+ "title": "مكتبة hsx للغة APL",
+ "description": "قوالب نصية بأسلوب JSX بأسماء عربية: تحليل الوسوم وسماتها.",
+ "entry": "hsx_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "hsx"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "hsx"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-hsx"
 }
